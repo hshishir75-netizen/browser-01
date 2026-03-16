@@ -1,0 +1,5 @@
+{
+  "name": "Aura Browser",
+  "description": "A light, fast, and secure mobile-first browser experience with built-in privacy protection and ad-blocking simulation.",
+  "requestFramePermissions": []
+}
